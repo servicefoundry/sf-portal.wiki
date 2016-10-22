@@ -82,10 +82,14 @@ SELECT * FROM sampletable;
 - Graph Databases
 
 #### The Data Model
-- **Cassandra** is sort of in its own data model class but can be described as a hybrid of a “**Key-value Store**” and a “**Column-Orientated**” database. 
+- **Cassandra** is sort of in its own data model class but can be described as a hybrid of a “**Key-value Store**” and a “**Column-Orientated**” database
 - **Cassandra** was modeled after Google’s “**Big Table**” and Amazon’s “**Dynamo**”
-Cassandra even has similarities to a “**Relational Database**” , but much more flexible.
+- Cassandra even has similarities to a “**Relational Database**” , but much more flexible
 
-
-
+#### Keyspaces
+- A **Keyspace** is a “container” for your data
+- Similar to a **Schema** in an RDBMS
+- Used to group **Column** Families together
+- Typically, a **Cluster** has one **Keyspace** per application
+- **Replication** is controlled on a per-keyspace basis
 
