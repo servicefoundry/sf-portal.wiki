@@ -74,4 +74,18 @@ SELECT * FROM sampletable;
 - Cassandra encourages “**Denormalization**” as oppose to relational “**Normalization**    ”
 - **Columns** can be created on the fly
 
+### Cassandra Data Model
+#### Types of NoSQL Databases
+- Key-Value Store*
+- Document Databases
+- Column Databases*
+- Graph Databases
+
+#### The Data Model
+- **Cassandra** is sort of in its own data model class but can be described as a hybrid of a “**Key-value Store**” and a “**Column-Orientated**” database. 
+- **Cassandra** was modeled after Google’s “**Big Table**” and Amazon’s “**Dynamo**”
+Cassandra even has similarities to a “**Relational Database**” , but much more flexible.
+
+
+
 
