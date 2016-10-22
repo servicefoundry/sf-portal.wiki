@@ -1,6 +1,6 @@
 # Cassandra
 ## Cassandra Overview
-### What is Apache Cassandra
+### What is Apache Cassandra?
 #### Cassandra Overview
 - Open source distributed database management system for handling huge amounts of data across many commodity systems
 - Cassandra is a “NoSQL” or “Non-Relational” database and  can be described as a mix between a “Key-value Store” and a “Column-Orientated” database
@@ -27,5 +27,51 @@
 - **Scalability** – New machines can easily be added with no downtime or interruption
 - **Fault Tolerance** – Failed nodes can be replaced with no downtime
 - **Cassandra Query Language (CQL)** – An SQL-like alternative
+
+#### CQL (Cassandra Query Language)
+- CQL is very similar to SQL (Structured Query Language) in terms of syntax and commands
+- Statements directly change data and/or change the way data is stored
+- All statements end with a semi-colon
+
+```sql
+SELECT * FROM sampletable;
+```
+
+#### Who Uses Cassandra?
+- Facebook
+- WalmartLabs
+- Constant Contact
+- Digg
+- AppScale
+- Netflix
+- Twitter
+- Zoho
+- IBM
+- FormSpring
+- Cisco WebEx
+- Rackspace
+- OpenX
+- Adobe
+- Comcast
+- eBay
+
+#### Easy Data Distribution
+- Maximum flexibility when distributing data
+- Easy to replicate across multiple datacenters
+- Easy to replicate in the cloud
+- Read and write to any node and all changes will sync automatically
+
+#### More Advantages
+- **Always On Architecture** – Continuous availability with no downtime
+- **Faster linear- scale performance**
+- **Operational Simplicity** – Administration is simplified
+- **Transaction Support**
+- **No new equipment required** - Very economical
+
+#### How Is Data Stored?
+- **Keyspaces** – A Keyspace is similar to a “Schema”
+- **Columns** – A “Column Family” is similar to a “Table” in a relational database except much more flexible
+- Cassandra encourages “**Denormalization**” as oppose to relational “**Normalization**    ”
+- **Columns** can be created on the fly
 
 
