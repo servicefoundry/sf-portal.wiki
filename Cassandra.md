@@ -93,3 +93,7 @@ SELECT * FROM sampletable;
 - Typically, a **Cluster** has one **Keyspace** per application
 - **Replication** is controlled on a per-keyspace basis
 
+#### Column Family
+- A “**Column Family**” is similar to a “**Table**” in a RDBMS because it has columns and rows
+- Relational database tables use a predefined, fixed schema. Column families do not which makes them very flexible
+- Cassandra’s data model promotes “**Denormalization**” which is the complete opposite of the relational database
