@@ -161,3 +161,10 @@ SELECT * FROM sampletable;
   |                                                                      |  
   +----------------------------------------------------------------------+  
   ```
+
+#### Replication Strategies
+
+- **Simple Strategy** – Use this for a single data center. It places the first replica on a node determined by the partitioner. Does not consider topology.
+
+- **NetworkTopologyStrategy**  - If you plan to have your cluster span across multiple data centers. Specifies how many replicas you want in each data center.
+
