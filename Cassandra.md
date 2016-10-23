@@ -498,8 +498,8 @@ DataStax Community Edition is a free software package that offers…
 DataStax Enterprise Edition is a premium software package that offers… 
 
 - All that Community Offers
-- OpsCenter Enterprise Version
-- Apache Hadoop (With MapReduce, Hive & Pig)
+- **OpsCenter** Enterprise Version
+- **Apache Hadoop*** (With MapReduce, Hive & Pig)
 - Enterprise Search
 - Premium Support
 - Advanced Security Features
@@ -516,7 +516,17 @@ DataStax Enterprise Edition is a premium software package that offers…
 - Rebalance & Repair Clusters
 - Alerts & Notifications
 
+#### Available Client Drivers
+There are client drivers available for the following languages…
 
+- Java
+- Python
+- Ruby
+- C# / .NET
+- Go
+- Node.js
+- Clojure
+- C++
 
 
 
