@@ -558,3 +558,128 @@ DataStax Distribution of Apache Cassandra is available in Linux rpm, deb, and ta
 ```
 http://www.planetcassandra.org/cassandra/
 ```
+
+### Cassandra Query Language CQL
+
+#### CQL Overview
+
+##### Defining Keyspaces in CQL
+
+```sql
+CREATE KEYSPACE people
+  WITH REPLICATION = { 'class' : 'SimpleStrategy', 'replication_factor' : 3 };
+
+CREATE KEYSPACE people 
+WITH REPLICATION = {'class' : 'NetworkTopologyStrategy', 'dc1' : 3, 'dc2' : 2};
+```
+
+##### Compound Keys
+
+- A compound primary key includes the partition key, which determines on which node data is stored, and one or more additional columns that determine clustering.
+
+- You need to know which fields you want to be able to sort and order by before you create the data model. 
+
+##### Creating Compound Keys
+
+ To create a compound primary key, use the keywords, PRIMARY KEY, followed by the comma-separated list of column names enclosed in parentheses.
+
+
+```sql
+CREATE TABLE emp (
+  empID int,
+  deptID int,
+  first_name varchar,
+  last_name varchar,
+  PRIMARY KEY (empID, deptID)
+);
+```
+
+##### UUID’s
+
+- Universal Unique ID is a field type that is used to avoid collisions in column names. 
+
+- 32 hex digits, 0-9 or a-f, which are case-insensitive, separated by dashes, -, after the 8th, 12th, 16th, and 20th digits. For example: 01234567-0123-0123-0123-0123456789ab
+
+#### TIMEUUID’s
+
+- Time Universal Unique ID is a field type that is used to avoid collisions in column names. 
+
+- timeuuidUses the time in 100 nanosecond intervals since 00:00:00.00 UTC (60 bits), a clock sequence number for prevention of duplicates (14 bits), plus the IEEE 801 MAC address (48 bits) to generate a unique identifier. For example: d2177dd0-eaa2-11de-a572-001b779c76e3
+
+- Some functions that you can use to insert timeUUIDs are “now()”, “dateOf()” and “minTimeuuid()/maxTimeuuid”
+
+#### Selecting Data
+
+```sql
+SELECT * FROM users;
+
+SELECT COUNT(*) FROM users;
+
+SELECT * FROM users LIMIT 25;
+
+SELECT * FROM users WHERE city = ‘Boston’   (city must be defined as a primary key or index)
+
+CREATE TABLE users (
+	id uuid,
+	first_name varchar,
+	last_name varchar,
+	age int,
+	city varchar,
+PRIMARY KEY (id, city, age)
+);
+```
+
+#### Inserting Data
+
+```sql
+INSERT INTO users (id, first_name, last_name, age, city)
+VALUES (now(), ‘John’, ‘Doe’, ‘33’, ‘Seattle’)
+
+
+INSERT INTO users (id, first_name, last_name, emails)
+  VALUES('frodo', 'Frodo', 'Baggins', {'f@baggins.com', 'baggins@gmail.com'});
+```
+
+NOTES:
+
+- If column exists, it is updated
+- You can qualify table names by keyspace
+
+#### Updating Data
+
+```sql
+UPDATE users SET age = 34 WHERE id = cfd66ccc-d857-4e90-b1e5-df98a3d40cd6
+
+UPDATE users SET age = 34, city = ‘Portland’ WHERE id = cfd66ccc-d857-4e90-b1e5-df98a3d40cd6
+
+UPDATE users
+  SET todo =
+  { '2012-9-24' : 'enter mordor',
+  '2012-10-2 12:00' : 'throw ring into mount doom' }
+  WHERE user_id = 'frodo';
+```
+
+#### Deleting Data
+
+```sql
+DELETE email, phone
+ FROM users
+WHERE user_name = 'jsmith';
+
+DELETE todo ['2012-9-24'] FROM users WHERE id = 'frodo';
+```
+
+#### Altering Tables
+
+```sql
+# Change Type
+ALTER TABLE users ALTER age TYPE int
+
+# Add Column
+ALTER TABLE users ADD state varchar;
+
+# Drop Column
+ALTER TABLE users DROP city
+```
+
+
