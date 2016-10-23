@@ -201,7 +201,7 @@ SELECT * FROM sampletable;
 - blog keyspace
 
   ```
-               users                             blog entries
+         users                                 blog entries
       +-----------+----------+-------+      +---------+-------+----------+----------+
       |           | name     | state |      |         | body  | user     | category |
       |  jbellis  +----------+-------+      + 92dbeb5 +-------+----------+----------+
@@ -243,4 +243,9 @@ SELECT * FROM sampletable;
       +-----------+---------------------+
 
   ```
+
+### Relational Database Comparison
+#### Relational Databases
+- Relational databases have been around for 40+ years and will always have a place in technology. There are many situations where a relational database is the best choice
+- NoSQL databases are NOT going to replace relational databases in all areas
 
