@@ -318,5 +318,39 @@ Basically, it comes down to what type of application or data structure you need.
 |    Write     |                  |       |     |       |     |       |
 |              |                  |       |     |       |     |       |
 +--------------+                  +-------+     +-------+     +-------+
-
+                                   SSTables      SSTables      SSTables 
 ```
+
+#### The Commit Log
+- First place data writes to on disk
+- Writes are “durable” even after a power failure
+- Append Only
+
+#### Writing To The Memtable
+- Per-ColumnFamily structure
+- “Write-back” cache of data partitions that are looked up by key
+- Stores writes until reaching a limit, and is then flushed
+- If node is down, the data will simply be sent to the next one
+
+#### Flushing The Memtable
+- When the Memtable is full, it gets “flushed”
+- Process of turning a Memtable into an SSTable
+- Can be triggered manually (nodetool)
+- Sorted by key and written out sequentially, which make writing very fast
+- Once flushed, SSTables are immutable
+
+#### Compaction
+- Process of merging multiple old SSTable files into a new one
+- Once finished, old SSTable files will be deleted
+- Compaction merges keys, creates indexes, combines columns and more
+
+#### Deleting Data
+- Cassandra does not delete as SSTables are immutable
+- Cassandra marks the data with a “**Tombstone**” which is a marker in a row that indicates that a column was deleted
+
+#### The “Read” Process
+- Reading data is done in parallel across all nodes in a cluster
+- If the node with the requested data is down then the data will be read from the node which holds a replica of the data
+
+
+
