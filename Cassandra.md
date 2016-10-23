@@ -552,3 +552,9 @@ There are client drivers available for the following languages…
 
 ### DataStax Windows Installer
 
+#### Use DataStax Community
+DataStax Distribution of Apache Cassandra is available in Linux rpm, deb, and tar packages, a Windows MSI installer, and a Mac OS X binary.
+
+```
+http://www.planetcassandra.org/cassandra/
+```
