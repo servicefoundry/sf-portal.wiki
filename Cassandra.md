@@ -352,5 +352,44 @@ Basically, it comes down to what type of application or data structure you need.
 - Reading data is done in parallel across all nodes in a cluster
 - If the node with the requested data is down then the data will be read from the node which holds a replica of the data
 
+### Work with Apache Hadoop
+#### What is Hadoop?
+Open source software framework for distributed storage and distributed processing of huge amounts of data on clusters of commodity hardware
+
+#### Quick History
+- Created in 2005 by Doug Cutting & Mike Cafarella
+- Named after Cutting’s son’s toy elephant
+- Framework written in Java, C and shell scripts
+- MapReduce & HDFS originally derived from Google’s MapReduce & GFS
+
+#### How Does It Work?
+- Breaks data into “**pieces**” and assigns each piece to a specific cluster node for analysis
+- The data does not need to be uniform as each piece is being handled by a separate process
+
+#### Core Hadoop Modules
+- Hadoop Common
+- HDFS
+- Hadoop YARN
+- Hadoop MapReduce
+
+#### Hadoop Ecosystem
+Includes all of the additional software packages that can install on top or along side of Hadoop
+
+- Apache Pig
+- Apache Hive
+- Apache Hbase
+- Apache Spark
+
+```
++--------+-----------+-------+-----+--------+-------------+------+-------+
+|        |           |       |     |        |             |      |       |
+|  Sqoop |           | Oozie | Pig | Mahout | RConnectors | Hive |       |
+|        |           |       |     |        |             |      | HBASE |
++--------+ Zookeeper +-------+-----+--------+-------------+------+       |
+|        |           |         YARN Map Reduce V2                |       |
+|  Flume |           +-------------------------------------------+-------+
+|        |           |                  HDFS                             |               
++--------+-----------+---------------------------------------------------+ 
+```
 
 
