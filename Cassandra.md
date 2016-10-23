@@ -276,5 +276,17 @@ Problems can arise when relational databases without enough hardware try and pro
 - Data can be inconsistent
 - Require expensive proprietary hardware
 
+#### Things To Consider
+When choosing a system/database for your projects or company, there are many things to factor in…
+
+- Complexity
+- Type of Data
+- Budget
+- Amount of Data
+- Traffic
+- Programming Languages
+
+#### Both Have Their Places
+Basically, it comes down to what type of application or data structure you need. NoSQL databases are better with handling huge amounts of data with easy scaling, while relational databases are better with more complex data and queries.
 
 
