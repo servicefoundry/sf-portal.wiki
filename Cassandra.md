@@ -289,4 +289,35 @@ When choosing a system/database for your projects or company, there are many thi
 #### Both Have Their Places
 Basically, it comes down to what type of application or data structure you need. NoSQL databases are better with handling huge amounts of data with easy scaling, while relational databases are better with more complex data and queries.
 
+### How It Works
+#### The “Write” Process
+- Logs data to the commit log
+- Writes data to the memtable
+- Flushes data from the memtable
+- Stores data on disk in SSTables
+- Compaction
 
+#### The “Write” Process
+keyspace
+
+```
+                                         memtable
++--------------+                    +-------+-------+-------+-------+
+|              |                    |       |       |       |       |
+|  Commit Log  |------------------->+-------+-------+-------+-------+
+|              |                    |       |       |       |       |
++--------------+                    +-------+-------+-------+-------+
+      /|\                           |       |       |       |       |
+       |                            +-------+-------+-------+-------+
+       |                                            |      
+       |                                            |
+       |                              +-------------+-------------+
+       |                              |             |             |
+       |                             \|/           \|/           \|/
++------+-------+                  +-------+     +-------+     +-------+     
+|              |                  |       |     |       |     |       |
+|    Write     |                  |       |     |       |     |       |
+|              |                  |       |     |       |     |       |
++--------------+                  +-------+     +-------+     +-------+
+
+```
