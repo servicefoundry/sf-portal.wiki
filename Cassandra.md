@@ -168,3 +168,34 @@ SELECT * FROM sampletable;
 
 - **NetworkTopologyStrategy**  - If you plan to have your cluster span across multiple data centers. Specifies how many replicas you want in each data center.
 
+#### Scheme Comparison
+
+- blog relational database
+
+  ```
+          +------------------------------------+
+          |    users table                     |    blog table  
+       +--*--+------+-------+     +---------+--*--+------------+-----+  
+   +--*| uid | name | state |     | blog_id | uid | blog_entry | cid |*--+
+   |   +-----+------+-------+     +---------+-----+------------+-----+   | 
+   |   |  1  | usrA | TX    |     | 101     |  1  | Today..... |  3  |   |
+   |   +-----+------+-------+     +---------+-----+------------+-----+   | 
+   |   |  2  | usrB | CA    |     | 102     |  2  | Yestoday.. |  2  |   |
+   |   +-----+------+-------+     +---------+-----+------------+-----+   | 
+   |   |  3  | usrC | NULL  |     | 103     |  1  | Last year. |  3  |   |
+   |   +-----+------+-------+     +---------+-----+------------+-----+   |
+   |                                                                     |
+   |                                                                     |
+   |      subscriber table                       category table          |
+   |   +------------+---------+--------+     +-----------------+-----+   |
+   +--*| subscriber | blogger | row_id |     | category        | cid |*--+
+       +------------+---------+--------+     +-----------------+-----+  
+       |     1      |    2    |   1    |     | sports          |  1  |
+       +------------+---------+--------+     +-----------------+-----+  
+       |     2      |    1    |   2    |     | fasion          |  2  |
+       +------------+---------+--------+     +-----------------+-----+    
+       |     1      |    3    |   3    |     | technology      |  3  |
+       +------------+---------+--------+     +-----------------+-----+    
+  ```
+
+
