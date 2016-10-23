@@ -392,4 +392,70 @@ Includes all of the additional software packages that can install on top or alon
 +--------+-----------+---------------------------------------------------+ 
 ```
 
+#### Apache Pig
+A platform for analyzing large data sets
+
+- Ease of Programming
+- Optimization
+- Extensibility
+
+#### Apache Hive
+Data warehouse infrastructure built on top of Hadoop for providing the following
+
+- Data summarization
+- Analytics
+- Querying (HiveQL)
+
+#### YARN
+
+- **Yet Another Resource Negotiator**
+- Packages resource management to be used by new engines
+- Manages CPU & Memory (More resources  planned)
+- Streamlines MapReduce to process data
+- Allows for running multiple apps in Hadoop
+
+#### About HDFS
+
+- **Hadoop Distributed File System**
+- Scalable, portable file-system written in Java for the Hadoop framework
+- Uses TCP/IP sockets for communication
+- Stores large files across multiple machines
+- Reliability comes from replication
+
+#### Scaling
+
+- Hadoop can be easily scaled from a single server to thousands of machines
+- Each machine offers local computation and storage
+- Enables businesses to run applications on thousands of nodes
+
+#### Speed
+
+- Distributed filesystem that maps data wherever it is located in a cluster
+- Processing tools are on the same servers as data
+- Can efficiently process TBs of data in minutes
+
+#### Hadoop-Cassandra Integration
+
+- Added back in Cassandra 0.6
+- Began with MapReduce Support
+- Support for Apache Pig and Hive
+- Implements the same interface as HDFS
+- DataStax Enterprise provides a simplified way to use Hadoop
+
+#### Hadoop-Cassandra Advantages
+
+- Preserves Data Locality
+- Use DC1 for transactional and DC2 for analytics
+- Replication between data centers is automatic and simplified
+- Fault tolerance
+- Analytics
+- MapReduce Implementation
+
+#### Disadvantages
+
+- Not a good solution for organizations with relatively little data with intense analysis needs
+- Significant learning curve building and operating clusters
+
+
+
 
