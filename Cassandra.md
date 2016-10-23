@@ -457,5 +457,69 @@ Data warehouse infrastructure built on top of Hadoop for providing the following
 - Significant learning curve building and operating clusters
 
 
+## Getting Started
 
+### Available Software
+
+#### Compatible Operating Systems
+
+- GNU/Linux
+- Microsoft Windows
+- Mac OSX
+
+#### Prerequisites & Requirements 
+- Requires the most stable version of Java 7
+- 4GB+ memory is recommended for production environment
+
+#### Cassandra Server
+
+- Apache Cassandra Core Server
+- Nodetool Admin Command Line Interface
+- CQLSH and Cassandra-cli Development Shell
+
+Apache provides binary tarballs and Debian packages 
+
+```
+http://cassandra.apache.org/download/
+```
+
+#### DataStax Community Distribution
+DataStax Community Edition is a free software package that offers… 
+
+- Apache Cassandra Core Server
+- Nodetool Admin Command Line Interface
+- CQLSH and Cassandra-cli Development Shell
+- Windows Installer & Mac OS X Binary
+- OpsCenter Community Version
+- Sample Database & Application
+- CQL Utility
+
+#### DataStax Enterprise Distribution
+DataStax Enterprise Edition is a premium software package that offers… 
+
+- All that Community Offers
+- OpsCenter Enterprise Version
+- Apache Hadoop (With MapReduce, Hive & Pig)
+- Enterprise Search
+- Premium Support
+- Advanced Security Features
+- Workload Management Benefits
+
+#### OpsCenter
+- Simplified Data Management
+- Easy To Use Visual Interface
+- Centralized Dashboard
+- Easy Installation
+- Real-Time Analytics
+- Multiple Data Center Support
+- Automated Management
+- Rebalance & Repair Clusters
+- Alerts & Notifications
+
+
+
+
+
+### Installing Cassandra in Linux
+### DataStax Windows Installer
 
