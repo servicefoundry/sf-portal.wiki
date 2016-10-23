@@ -249,3 +249,32 @@ SELECT * FROM sampletable;
 - Relational databases have been around for 40+ years and will always have a place in technology. There are many situations where a relational database is the best choice
 - NoSQL databases are NOT going to replace relational databases in all areas
 
+#### Advantages of NoSQL
+- Handles Big Data Much Better Than RDBMS
+- Cheaper Hardware & Software
+- Easier Scaling
+- Much More Flexible (Relatively Schema-Free)
+- Map and Reduce Capability
+- Less Management
+
+#### Advantages of RDBMS
+- Better For Complex Data
+- Better Support 
+- Better For “Relational” or “Object Orientated” Data
+- Been Around Longer
+- Better Data Analytics
+
+#### Scale-Up vs. Scale-Out
+- **Scale-Up Architecture (Relational)** – Storage is confined to a single form-factor which needs more resources to scale (CPU, Memory, etc) to a single node. 
+
+- **Scale-Out Architecture (NoSQL)** -  The total amount of disk space can be easily expanded as needed. When a storage array reaches it’s max, another will pick it up where the last left off. This makes scaling significantly easier and less expensive. 
+
+#### RDBMS & Big Data
+Problems can arise when relational databases without enough hardware try and process and query the huge amounts of data that some of todays applications create
+
+- SQL Queries can take a huge amount of time with large data volume
+- Data can be inconsistent
+- Require expensive proprietary hardware
+
+
+
