@@ -528,8 +528,27 @@ There are client drivers available for the following languages…
 - Clojure
 - C++
 
-
-
 ### Installing Cassandra in Linux
+
+#### Prerequisites
+
+- The latest version of Java 8, either the Oracle Java Standard Edition 8 or OpenJDK 8. To verify that you have the correct version of java installed, type java -version.
+- For using cqlsh, the latest version of Python 2.7. To verify that you have the correct version of Python installed, type python --version.
+
+#### Installation from binary tarball files
+
+1. Download the latest stable release from the Apache Cassandra downloads website.
+1. Untar the file somewhere, for example:
+   
+  ```
+  $ tar -xvf apache-cassandra-3.9-bin.tar.gz cassandra
+  ```
+
+1. Optionally add apache-cassandra-3.9\bin to your path.
+1. Start Cassandra in the foreground by invoking `bin/cassandra -f` from the command line. Press “Control-C” to stop Cassandra. Start Cassandra in the background by invoking `bin/cassandra` from the command line. Invoke `kill pid` or `pkill -f CassandraDaemon` to stop Cassandra, where pid is the Cassandra process id, which you can find for example by invoking `pgrep -f CassandraDaemon`.
+1. Verify that Cassandra is running by invoking `bin/nodetool status` from the command line.
+1. Configuration files are located in the `conf` sub-directory.
+1. Since Cassandra 2.1, log and data directories are located in the `logs` and `data` sub-directories respectively. Older versions defaulted to `/var/log/cassandra` and `/var/lib/cassandra`. Due to this, it is necessary to either start Cassandra with root privileges or change `conf/cassandra.yaml` to use directories owned by the current user.
+
 ### DataStax Windows Installer
 
