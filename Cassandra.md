@@ -176,7 +176,7 @@ SELECT * FROM sampletable;
           +------------------------------------+
           |    users table                     |    blog table  
        +--*--+------+-------+     +---------+--*--+------------+-----+  
-   +--*| uid | name | state |     | blog_id | uid | blog_entry | cid |*--+
+   +---| uid | name | state |     | blog_id | uid | blog_entry | cid |---+
    |   +-----+------+-------+     +---------+-----+------------+-----+   | 
    |   |  1  | usrA | TX    |     | 101     |  1  | Today..... |  3  |   |
    |   +-----+------+-------+     +---------+-----+------------+-----+   | 
@@ -188,7 +188,7 @@ SELECT * FROM sampletable;
    |                                                                     |
    |      subscriber table                       category table          |
    |   +------------+---------+--------+     +-----------------+-----+   |
-   +--*| subscriber | blogger | row_id |     | category        | cid |*--+
+   +---| subscriber | blogger | row_id |     | category        | cid |---+
        +------------+---------+--------+     +-----------------+-----+  
        |     1      |    2    |   1    |     | sports          |  1  |
        +------------+---------+--------+     +-----------------+-----+  
